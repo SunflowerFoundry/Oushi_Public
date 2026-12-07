@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# 偶拾 (Oushi) · Copyright © 2026 Zuming Hu · https://github.com/SolarZumi/Oushi_Public
+# 偶拾 (Oushi) · Copyright © 2026 Zuming Hu · https://github.com/SunflowerFoundry/Oushi_Public
 # Licensed under the GNU GPL v3 with additional terms under its section 7: see LICENSE and ADDITIONAL-TERMS.md.
 
 """Builds the app's string catalogs from keys.json and the per-language files beside it, and checks that the

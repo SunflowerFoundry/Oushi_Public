@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# 偶拾 (Oushi) · Copyright © 2026 Zuming Hu · https://github.com/SolarZumi/Oushi_Public
+# 偶拾 (Oushi) · Copyright © 2026 Zuming Hu · https://github.com/SunflowerFoundry/Oushi_Public
 # Licensed under the GNU GPL v3 with additional terms under its section 7: see LICENSE and ADDITIONAL-TERMS.md.
 """Copy the authoritative license files into the app, or verify them with --check."""
 import argparse

@@ -1,4 +1,4 @@
-// 偶拾 (Oushi) · Copyright © 2026 Zuming Hu · https://github.com/SolarZumi/Oushi_Public
+// 偶拾 (Oushi) · Copyright © 2026 Zuming Hu · https://github.com/SunflowerFoundry/Oushi_Public
 // Licensed under the GNU GPL v3 with additional terms under its section 7: see LICENSE and ADDITIONAL-TERMS.md.
 
 /// The order photos and videos come up for review: at random, the newest first, or the oldest first. Whatever

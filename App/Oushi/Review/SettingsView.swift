@@ -1,4 +1,4 @@
-// 偶拾 (Oushi) · Copyright © 2026 Zuming Hu · https://github.com/SolarZumi/Oushi_Public
+// 偶拾 (Oushi) · Copyright © 2026 Zuming Hu · https://github.com/SunflowerFoundry/Oushi_Public
 // Licensed under the GNU GPL v3 with additional terms under its section 7: see LICENSE and ADDITIONAL-TERMS.md.
 
 import OushiCore
@@ -234,7 +234,7 @@ private func webRow(_ title: LocalizedStringKey, destination: URL) -> some View 
 /// requires distributed works to retain attribution. The license documents are read from the public repository, so
 /// changes to them reach users at once; the copies bundled with the app stand in when the repository can't be reached.
 struct OpenSourceLicenseView: View {
-    private static let repository = URL(string: "https://github.com/SolarZumi/Oushi_Public")!
+    private static let repository = URL(string: "https://github.com/SunflowerFoundry/Oushi_Public")!
 
     var body: some View {
         List {
@@ -250,7 +250,7 @@ struct OpenSourceLicenseView: View {
                         Image(systemName: "arrow.up.forward.app")
                     } label: {
                         Text("源代码")
-                        Text(verbatim: "github.com/SolarZumi/Oushi_Public")
+                        Text(verbatim: "github.com/SunflowerFoundry/Oushi_Public")
                     }
                 }
                 .tint(.primary)
@@ -290,10 +290,10 @@ private enum LicenseDocument: String {
     case branding = "BRANDING.md"
 
     /// The file as GitHub shows it, for opening in the browser.
-    var page: URL { URL(string: "https://github.com/SolarZumi/Oushi_Public/blob/main/\(rawValue)")! }
+    var page: URL { URL(string: "https://github.com/SunflowerFoundry/Oushi_Public/blob/main/\(rawValue)")! }
 
     /// The file's current text on the repository's main branch.
-    private var source: URL { URL(string: "https://raw.githubusercontent.com/SolarZumi/Oushi_Public/main/\(rawValue)")! }
+    private var source: URL { URL(string: "https://raw.githubusercontent.com/SunflowerFoundry/Oushi_Public/main/\(rawValue)")! }
 
     private var bundledResource: String {
         switch self {

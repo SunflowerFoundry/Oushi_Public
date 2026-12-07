@@ -3,7 +3,7 @@
 Version 1.1 · October 13, 2026
 
 偶拾 (Oushi) · Copyright © 2026 Zuming Hu
-Original repository: https://github.com/SolarZumi/Oushi_Public
+Original repository: https://github.com/SunflowerFoundry/Oushi_Public
 
 ## 1. Scope and private use
 
@@ -25,7 +25,7 @@ When distributing the Program or a work based on it, preserve the existing copyr
 
 - Original project: 偶拾 (Oushi)
 - Original author: Zuming Hu
-- Original repository: https://github.com/SolarZumi/Oushi_Public
+- Original repository: https://github.com/SunflowerFoundry/Oushi_Public
 
 For a distributed work with an interactive user interface, include this attribution in its Appropriate Legal Notices on a readily accessible page within that interface, such as About or Open Source Licenses. The information must be legible. You may change the layout, translate the labels and add your own authorship and contribution notices, but must not remove or misrepresent the original attribution. For a distributed work without an interactive interface, retain the attribution in its accompanying notices or documentation.
 
@@ -62,7 +62,7 @@ The English text is authoritative. The Chinese translation below is provided for
 版本 1.1 · 2026 年 10 月 13 日
 
 偶拾（Oushi）· 版权所有 © 2026 Zuming Hu
-原项目仓库：https://github.com/SolarZumi/Oushi_Public
+原项目仓库：https://github.com/SunflowerFoundry/Oushi_Public
 
 ## 一、适用范围与自用
 
@@ -84,7 +84,7 @@ The English text is authoritative. The Chinese translation below is provided for
 
 - 原项目：偶拾（Oushi）
 - 原作者：Zuming Hu
-- 原项目仓库：https://github.com/SolarZumi/Oushi_Public
+- 原项目仓库：https://github.com/SunflowerFoundry/Oushi_Public
 
 如果分发的软件带有交互界面，应在用户可从该界面方便访问的法律声明页面中，清晰显示这些信息，例如“关于”或“开源许可”页面。你可以调整布局、翻译字段名称，并补充自己的作者和贡献信息，但不得删除或歪曲原项目的来源信息。如果分发的软件没有交互界面，应在随附的声明文件或文档中保留这些信息。
 
